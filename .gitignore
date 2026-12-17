@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local trace databases (they can contain prompts and data from your runs)
+.agentreplay/
+
+.env
+.DS_Store
+
+# Personal interview prep
+INTERVIEW_NOTES.md
